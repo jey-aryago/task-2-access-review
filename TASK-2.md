@@ -6,7 +6,7 @@
 ## How I checked
 
 1. **The rule.** A leaver may keep access until 23:59:59 IST on their last working day (`exit_date`). A contractor may keep access until the end of their `access_end` day. After that, every account must be off. Any sign-in after that time is a possible security incident, which must be escalated the same day. An account left enabled must be disabled within 1 working day.
-2. **Who left.** I read `hr/hr_roster.csv` and filtered `status` = Left: 26 people. The dates come in two formats (`19-01-2026` and `2026-11-14`), so I read both. GCL-0060 (Komal Salunkhe) appears twice. Her newest row (joined 2026-02-02) is Active, so she is a current employee and not a leaver.
+2. **Who left.** I read `hr/hr_roster.csv` and filtered `status` = Left: 26 rows. The dates come in two formats (`19-01-2026` and `2026-11-14`), so I read both. GCL-0060 (Komal Salunkhe) appears twice. The policy says the row with the latest `join_date` is current. Her newest row (joined 2026-02-02) is Active, so she is a current employee and not a leaver. That leaves **25 leavers**.
 3. **Directory.** For each leaver, I found the account in `exports/directory_accounts.csv` by `employee_id` and checked `enabled` = TRUE. Where `employee_id` was blank, I matched by email or by exact name.
 4. **VPN.** I checked `exports/vpn_accounts.csv` by username, and `exports/vpn_sessions.csv` for sessions after the exit. Session times are in UTC, so I converted them to IST (+5:30).
 5. **Contractors.** In `hr/contractors.csv`, three contracts had ended before 30 Nov 2026: CTR-04, CTR-09 and CTR-12. CTR-07's contract ends on 30 Nov, the review day, so that contractor is still allowed.
@@ -31,8 +31,8 @@ The script that does all this is `review.py`. Run it with `python review.py` and
 | 11 | Seema Pujari (CTR-04, Sahaj Callcare) | Directory | `ext.seema.pujari` | The contract ended 31 Oct 2026. The account is still enabled, and its `employee_id` is blank (I matched it by email). | Disable within 1 working day and tell the sponsor (GCL-0154). |
 | 12 | Seema Pujari (CTR-04, Sahaj Callcare) | Booking Console | `ext.seema.pujari@ghatpath.example` | The contract ended 31 Oct 2026. The account is still Active. | Disable within 1 working day and tell the sponsor (GCL-0154). |
 
-**Total:** 3 critical rows (post-exit use) and 12 accounts still switched on, belonging to 7 people.
-The other 19 leavers, plus contractor CTR-09, have all their accounts disabled. Most of the leavers are drivers and mechanics, who never had system accounts.
+**Total:** 3 critical rows (post-exit use) and 12 accounts still switched on, belonging to 8 people (6 leavers and 2 expired contractors).
+The other 19 leavers, plus expired contractor CTR-09, have no enabled account in any of the four systems.
 
 ---
 
