@@ -1,0 +1,6 @@
+# Track only the Task 2 deliverables; keep the kit and staff exports out.
+*
+!.gitignore
+!TASK-2.md
+!review.py
+!leaver_findings.csv

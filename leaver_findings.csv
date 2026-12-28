@@ -1,0 +1,16 @@
+severity,person,person_id,system,account,problem,action
+Critical,Aarti Deshpande,GCL-0181,directory,aarti.deshpande,Used AFTER leaving (left on 14 Nov 2026): 21 Nov 2026 22:11 IST,URGENT - tell the security lead today as a possible incident. Disable all of this person's accounts. Keep all logs. Do not contact the former employee.
+Critical,Aarti Deshpande,GCL-0181,vpn,aarti.deshpande,"Used AFTER leaving (left on 14 Nov 2026): VS100227 15 Nov 2026 00:35 IST to 15 Nov 2026 03:18 IST from 192.0.2.201, 392 MB; VS100247 21 Nov 2026 22:10 IST to 21 Nov 2026 23:32 IST from 192.0.2.201, 614 MB",URGENT - tell the security lead today as a possible incident. Disable all of this person's accounts. Keep all logs. Do not contact the former employee.
+Critical,Ashwini Ghorpade,GCL-0138,booking_console,ashwini.ghorpade@ghatpath.example,Used AFTER leaving (left on 31 Oct 2026): 02 Nov 2026 10:12 IST,URGENT - tell the security lead today as a possible incident. Disable all of this person's accounts. Keep all logs. Do not contact the former employee.
+High,Aarti Deshpande,GCL-0181,directory,aarti.deshpande,Leaver: left on 14 Nov 2026 but account is still enabled,Disable within 1 working day.
+High,Aarti Deshpande,GCL-0181,vpn,aarti.deshpande,Leaver: left on 14 Nov 2026 but account is still enabled,Disable within 1 working day.
+High,Ashwini Ghorpade,GCL-0138,booking_console,ashwini.ghorpade@ghatpath.example,Leaver: left on 31 Oct 2026 but account is still enabled,Disable within 1 working day.
+High,Harshad Shaikh,GCL-0182,directory,harshad.shaikh,Leaver: left on 16 Oct 2026 but account is still enabled,Disable within 1 working day.
+High,Harshad Shaikh,GCL-0182,finance,GCL0182,Leaver: left on 16 Oct 2026 but account is still enabled,Disable within 1 working day.
+High,Harshad Shaikh,GCL-0182,vpn,harshad.shaikh,Leaver: left on 16 Oct 2026 but account is still enabled,Disable within 1 working day.
+High,Kailas Sawant,CTR-12,vpn,ext.kailas.sawant,Contractor expired: contract ended 15 Nov 2026 but account is still enabled,Disable within 1 working day and tell the sponsor (GCL-0188).
+High,Madhuri Gavade,GCL-0037,vpn,madhuri.gavade,Leaver: left on 30 Sep 2026 but account is still enabled,Disable within 1 working day.
+High,Nikhil Ghorpade,GCL-0028,booking_console,nikhil.ghorpade@ghatpath.example,Leaver: left on 14 Aug 2026 but account is still enabled,Disable within 1 working day.
+High,Pallavi Hiremath,GCL-0049,booking_console,pallavi.hiremath@ghatpath.example,Leaver: left on 30 Oct 2026 but account is still enabled (status Locked - still counts as on),Disable within 1 working day.
+High,Seema Pujari,CTR-04,booking_console,ext.seema.pujari@ghatpath.example,Contractor expired: contract ended 31 Oct 2026 but account is still enabled,Disable within 1 working day and tell the sponsor (GCL-0154).
+High,Seema Pujari,CTR-04,directory,ext.seema.pujari,Contractor expired: contract ended 31 Oct 2026 but account is still enabled,Disable within 1 working day and tell the sponsor (GCL-0154).
